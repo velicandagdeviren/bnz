@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+*.md
+node_modules
+npm-debug.log
+.env.local
+.env.*.local
+.DS_Store
+.vscode
+.idea
+dist/.client
+.lovable
+bun.lock
